@@ -123,7 +123,7 @@ Keep responses concise but comprehensive, suitable for medical students.`;
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "Authorization": `Bearer ${process.env.CONVEX_OPENAI_API_KEY}`,
+          "Authorization": `Bearer ${process.env.OPENROUTER_API_KEY}`,
         },
         body: JSON.stringify({
           model: "gpt-4.1-nano",
